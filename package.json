@@ -1,21 +1,21 @@
 {
-  "name": "pdf-genie-test",
+  "name": "pdf-genie",
   "version": "1.0.0",
-  "description": "",
+  "description": "AWS Lambda container that converts documents to and from PDF with LibreOffice",
   "main": "handler.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/madscientist111/pdf-genie-test.git"
+    "url": "git+https://github.com/madscientist111/pdf-genie.git"
   },
   "author": "shoo <github/madscientist111>",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/madscientist111/pdf-genie-test/issues"
+    "url": "https://github.com/madscientist111/pdf-genie/issues"
   },
-  "homepage": "https://github.com/madscientist111/pdf-genie-test#readme",
+  "homepage": "https://github.com/madscientist111/pdf-genie#readme",
   "dependencies": {
     "aws-sdk": "^2.1415.0",
     "axios": "^1.4.0",
