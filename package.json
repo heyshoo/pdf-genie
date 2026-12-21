@@ -8,14 +8,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/madscientist111/pdf-genie.git"
+    "url": "git+https://github.com/heyshoo/pdf-genie.git"
   },
-  "author": "shoo <github/madscientist111>",
+  "author": "shoo <github/heyshoo>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/madscientist111/pdf-genie/issues"
+    "url": "https://github.com/heyshoo/pdf-genie/issues"
   },
-  "homepage": "https://github.com/madscientist111/pdf-genie#readme",
+  "homepage": "https://github.com/heyshoo/pdf-genie#readme",
   "dependencies": {
     "aws-sdk": "^2.1415.0",
     "axios": "^1.4.0",
